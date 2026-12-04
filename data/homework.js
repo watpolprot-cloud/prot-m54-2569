@@ -18,7 +18,7 @@ window.M54_HW = {
   weeks: [
     {
       week: 5, label: "5–6", from: "2026-11-23", to: "2026-12-04", posted: "2026-12-04",
-      image: "docs/2569/hw/hw-2569-2-reopen-8dec-v2.jpg",
+      image: "docs/2569/hw/hw-2569-2-reopen-8dec-v3.jpg",
       note: "รวมการบ้านสัปดาห์ที่ 5 กับงานช่วงเรียน On Hand (อัปเดต 4 ธ.ค. 2569) · เปิดเรียนวันอังคารที่ 8 ธ.ค. 2569 (จันทร์ 7 ธ.ค. หยุดชดเชยวันพ่อแห่งชาติ) เช็กงานทุกชิ้นให้พร้อมส่ง",
       items: [
         { key: "is2", subj: "IS2", teacher: "ครูนพพล", task: "ปิดแผน Design Coach + Pitch Planner ให้ครบทุกกลุ่ม", note: "ภายในศุกร์ 4 ธ.ค. กดยืนยันสเปกและยืนยันแผนให้ครบ ตัวแทนกลุ่มนัดเพื่อนคุยกันแล้วกรอก", art: "pitchplan", mode: "group", due: "2026-12-04" },
@@ -33,7 +33,6 @@ window.M54_HW = {
         { key: 2, subj: "ภาษาอังกฤษ", teacher: "ครูสุพัตรา", task: "แบบฝึกหัดหัวข้อที่ 9, 10 หน้า 47", art: "workbook", mode: "", due: "" },
         { key: 3, subj: "ภาษาอังกฤษ", teacher: "ครูสุพัตรา", task: "จด question tag", art: "qtag", mode: "", due: "" },
         { key: 4, subj: "เคมี", teacher: "ครูสุดสาคร", task: "เตรียมสารละลายมา คนละ 1 สาร ห้ามซ้ำกัน", note: "นำมาวันจันทร์ที่ 30 พ.ย.", art: "solution", mode: "", due: "2026-11-30" },
-        { key: 5, subj: "เคมี", teacher: "ครูสุดสาคร", task: "สอบหลังเลิกเรียน", note: "วันและเวลาสอบให้ยึดตามที่ครูผู้สอนแจ้ง", art: "exam", mode: "", due: "" },
         { key: 6, subj: "คณิตศาสตร์พื้นฐาน", teacher: "ครูธวัชชัย", task: "ส่งชีทเรื่องลำดับและอนุกรม", art: "sequence", mode: "", due: "" },
         { key: 8, subj: "เศรษฐศาสตร์", teacher: "ครูธีรวัฒน์", task: "จดงานที่ 5 การเปลี่ยนแปลงของราคาดุลยภาพ และปริมาณดุลยภาพ", art: "supplydemand", mode: "", due: "" },
         { key: 9, subj: "ภาษาอังกฤษเพื่อการสื่อสาร", teacher: "ครู Karl Patrick Soriano", task: "Worksheet S2P6-1", art: "sheets", mode: "", due: "" },
