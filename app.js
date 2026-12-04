@@ -852,6 +852,8 @@
      ติ๊ก "ทำเสร็จแล้ว" เก็บใน localStorage ของเครื่องผู้ใช้เท่านั้น ไม่ส่งไปที่ใด */
   var HW = window.M54_HW || { weeks: [] }, hwWeeks = (HW.weeks || []).slice().sort(function (a, b) { return b.week - a.week; }), hwCur = hwWeeks.length ? hwWeeks[0].week : 0;
   var HWIMG = {}; ((SITE.timetable || {}).teachers || []).forEach(function (t) { HWIMG[t.name] = t.img; });
+  /* key ของแต่ละงาน (ถ้ามี) ทำให้ติ๊กเดิมไม่เลื่อนเมื่อแทรกงานใหม่หรือสลับลำดับ */
+  function hwId(x, i) { return x && x.key != null ? x.key : i; }
   function hwKey(w, i) { return "m54hw:" + (HW.term || SITE.term) + ":w" + w + ":" + i; }
   function hwGet(k) { try { return localStorage.getItem(k) === "1"; } catch (e) { return false; } }
   function hwSet(k, v) { try { if (v) localStorage.setItem(k, "1"); else localStorage.removeItem(k); } catch (e) {} }
@@ -871,13 +873,13 @@
     }).join("");
     $("#hwWeeks").hidden = hwWeeks.length < 2;
     $("#hwTitle").innerHTML = 'การบ้าน<span class="nw">สัปดาห์ที่ ' + esc(wk.label || wk.week) + '</span> <span class="nw">' + esc(hwRange(wk.from, wk.to)) + "</span>";
-    var items = wk.items || [], done = items.filter(function (x, i) { return hwGet(hwKey(wk.week, i)); }).length;
+    var items = wk.items || [], done = items.filter(function (x, i) { return hwGet(hwKey(wk.week, hwId(x, i))); }).length;
     var subj = []; items.forEach(function (x) { if (subj.indexOf(x.subj) < 0) subj.push(x.subj); });
     var team = items.filter(function (x) { return x.mode === "pair" || x.mode === "group"; }).length, pct = items.length ? Math.round(done / items.length * 100) : 0;
     var head = '<div class="hw-sum"><div class="hw-stat"><b>' + items.length + "</b><span>งาน</span></div><div class=\"hw-stat\"><b>" + subj.length + "</b><span>วิชา</span></div><div class=\"hw-stat\"><b>" + team + "</b><span>งานคู่/กลุ่ม</span></div>" +
       '<div class="hw-prog"><div class="hw-prog-t"><b>ทำเสร็จแล้ว ' + done + " จาก " + items.length + " งาน</b><span>" + (done === items.length && items.length ? "ครบทุกงานแล้ว" : "ติ๊กได้ทีละงานด้านล่าง") + '</span></div><div class="hw-bar"><i style="width:' + pct + '%"></i></div></div></div>';
     var cards = items.map(function (x, i) {
-      var on = hwGet(hwKey(wk.week, i)), tag = x.mode === "pair" ? "งานคู่" : x.mode === "group" ? "งานกลุ่ม" + (x.size ? " " + x.size + " คน" : "") : x.mode === "solo" ? "งานเดี่ยว" : "";
+      var on = hwGet(hwKey(wk.week, hwId(x, i))), tag = x.mode === "pair" ? "งานคู่" : x.mode === "group" ? "งานกลุ่ม" + (x.size ? " " + x.size + " คน" : "") : x.mode === "solo" ? "งานเดี่ยว" : "";
       var tin = hwAv(x.teacher) + "<i>" + hwWords(x.teacher) + "</i>", u = tLink(x.teacher);
       var due = x.due ? (function () { var d = diffDays(x.due, TODAY); return "ส่ง " + thMed(x.due) + (d > 1 ? " (อีก " + d + " วัน)" : d === 1 ? " (พรุ่งนี้)" : d === 0 ? " (วันนี้)" : ""); })() : "กำหนดส่งตามที่ครูผู้สอนแจ้ง";
       var tone = (window.M54_HW_TONES || {})[x.subj] || ["#3d2466", "#6a44a3"], art = (window.M54_HW_ART || {})[x.art] || (window.M54_HW_ART || {}).general || "";
@@ -886,7 +888,7 @@
         (art ? '<svg class="hw-ill" viewBox="0 0 120 120" aria-hidden="true" focusable="false">' + art + "</svg>" : "") + (on ? '<span class="hw-stamp">เสร็จแล้ว</span>' : "") + "</div>" +
         '<div class="hw-body"><h3>' + hwWords(x.task) + "</h3>" + (x.note ? '<p class="muted">' + tx(x.note) + "</p>" : "") +
         '<div class="hw-foot">' + (u ? hl(u, tin, "tt-who") : '<span class="tt-who">' + tin + "</span>") + '<span class="hw-due' + (x.due ? " set" : "") + '">' + esc(due) + "</span></div>" +
-        '<button class="hw-check" data-hwi="' + i + '" aria-pressed="' + on + '">' + (on ? "ทำเสร็จแล้ว" : "กดเมื่อทำเสร็จ") + "</button></div></article>";
+        '<button class="hw-check" data-hwi="' + esc(hwId(x, i)) + '" aria-pressed="' + on + '">' + (on ? "ทำเสร็จแล้ว" : "กดเมื่อทำเสร็จ") + "</button></div></article>";
     }).join("");
     box.innerHTML = head + (wk.note ? '<p class="hw-note">' + tx(wk.note) + "</p>" : "") + '<div class="hw-grid">' + cards + "</div>" +
       '<p class="hw-btns">' + (wk.image ? '<a class="btn gold small" href="' + esc(wk.image) + '" target="_blank" rel="noopener">ภาพสรุปการบ้านสัปดาห์นี้</a> ' : "") + '<button class="btn line small" data-hwlink="' + wk.week + '">คัดลอกลิงก์สัปดาห์นี้</button></p>' +
