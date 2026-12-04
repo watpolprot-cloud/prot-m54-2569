@@ -228,6 +228,19 @@ window.M54_HW_ART = {
     '<ellipse cx="34" cy="20" rx="20" ry="7" /><path d="M14 20v20c0 4 9 7 20 7s20-3 20-7V20M14 30c0 4 9 7 20 7s20-3 20-7" />' +
     '<circle cx="94" cy="28" r="12" /><circle cx="94" cy="28" r="4.5" /><path d="M106.0 28.0L111.0 28.0M102.5 36.5L106.0 40.0M94.0 40.0L94.0 45.0M85.5 36.5L82.0 40.0M82.0 28.0L77.0 28.0M85.5 19.5L82.0 16.0M94.0 16.0L94.0 11.0M102.5 19.5L106.0 16.0" />' +
     '<path d="M94 50v14c0 6-4 10-10 10h-4M86 70l-6 4 6 4" opacity=".7" /></g>',
+  /* สอบ Quiz หน่วยคลื่นเสียง: ลำโพง คลื่นเสียง กราฟคลื่น และกระดาษสอบ */
+  soundquiz: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M10 34h12l16-14v52L22 58H10z" />' +
+    '<path d="M48 34c5 5 5 19 0 24M56 26c10 10 10 30 0 40M64 18c15 15 15 41 0 56" opacity=".85" />' +
+    '<path d="M10 92c7-12 14-12 21 0s14 12 21 0 14-12 21 0" />' +
+    '<rect x="80" y="62" width="32" height="46" rx="4" /><path d="M86 74h20M86 84h20M86 94h12" opacity=".7" />' +
+    '<path d="M104 12l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" opacity=".85" /></g>',
+  /* IS2 ปิดแผน Design Coach และ Pitch Planner: แชตบอต รายการด่าน และจรวดนำเสนอ */
+  pitchplan: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M14 12h50a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H34l-12 10V54h-8a8 8 0 0 1-8-8V20a8 8 0 0 1 8-8z" />' +
+    '<circle cx="28" cy="33" r="3" fill="currentColor" /><circle cx="52" cy="33" r="3" fill="currentColor" /><path d="M32 42c4 3 12 3 16 0" />' +
+    '<rect x="14" y="72" width="54" height="38" rx="5" /><path d="M22 84l3 3 5-6M36 84h24M22 98l3 3 5-6M36 98h18" />' +
+    '<path d="M98 12c8 8 12 20 12 32v26H86V44c0-12 4-24 12-32z" /><circle cx="98" cy="38" r="5" /><path d="M86 56l-8 10v8l8-4M110 56l8 10v8l-8-4" /><path d="M92 76l6 14 6-14" opacity=".85" /></g>',
   /* สำรอง: สมุดงานทั่วไป */
   general: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
     '<rect x="26" y="16" width="68" height="88" rx="6" /><path d="M46 16v-4h28v4" /><path d="M40 44l6 6 10-12M40 66l6 6 10-12" />' +
@@ -246,5 +259,7 @@ window.M54_HW_TONES = {
   "วอลเลย์บอล 2": ["#103a73", "#1a8ad1"],
   "เคมี": ["#0b4a5e", "#1ba3a8"],
   "ชีววิทยา": ["#1d5230", "#3fa35a"],
-  "คณิตศาสตร์พื้นฐาน": ["#20404f", "#3f7f8f"]
+  "คณิตศาสตร์พื้นฐาน": ["#20404f", "#3f7f8f"],
+  "ฟิสิกส์เพิ่มเติม": ["#0f2a4a", "#2a5f9e"],
+  "IS2": ["#3a2a0a", "#9a6a14"]
 };
