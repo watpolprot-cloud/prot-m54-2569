@@ -241,6 +241,30 @@ window.M54_HW_ART = {
     '<circle cx="28" cy="33" r="3" fill="currentColor" /><circle cx="52" cy="33" r="3" fill="currentColor" /><path d="M32 42c4 3 12 3 16 0" />' +
     '<rect x="14" y="72" width="54" height="38" rx="5" /><path d="M22 84l3 3 5-6M36 84h24M22 98l3 3 5-6M36 98h18" />' +
     '<path d="M98 12c8 8 12 20 12 32v26H86V44c0-12 4-24 12-32z" /><circle cx="98" cy="38" r="5" /><path d="M86 56l-8 10v8l8-4M110 56l8 10v8l-8-4" /><path d="M92 76l6 14 6-14" opacity=".85" /></g>',
+  /* ทำ Infographic ลำดับเลขคณิตและเรขาคณิต: โปสเตอร์ที่มีแท่งเพิ่มทีละเท่ากัน และวงกลมที่ขยายเป็นเท่าตัว */
+  infographic: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<rect x="14" y="8" width="92" height="104" rx="6" /><path d="M26 22h40M26 30h24" opacity=".7" />' +
+    '<rect x="24" y="72" width="8" height="12" rx="1" /><rect x="36" y="64" width="8" height="20" rx="1" /><rect x="48" y="56" width="8" height="28" rx="1" /><rect x="60" y="48" width="8" height="36" rx="1" /><path d="M22 90h50" opacity=".6" />' +
+    '<circle cx="80" cy="98" r="3" /><circle cx="88" cy="96" r="5" /><circle cx="98" cy="92" r="8" opacity=".9" />' +
+    '<path d="M80 30l6 6 12-14" /><path d="M78 52h18M78 60h12" opacity=".7" /></g>',
+  /* ส่งใบการทดลองกรดเบส: กระดาษลิตมัส แถบสี pH หลอดหยด และใบบันทึกผล */
+  acidbase: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<rect x="62" y="34" width="48" height="74" rx="5" /><path d="M72 50h28M72 62h28M72 74h20" opacity=".7" /><path d="M72 88l4 4 8-9M88 90h12" />' +
+    '<rect x="10" y="62" width="44" height="14" rx="2" /><path d="M21 62v14M32 62v14M43 62v14" opacity=".7" /><rect x="12" y="64" width="8" height="10" fill="currentColor" fill-opacity=".35" stroke="none" /><rect x="45" y="64" width="8" height="10" fill="currentColor" fill-opacity=".7" stroke="none" />' +
+    '<path d="M30 10v8M24 18h12l-2 26c0 3-2 5-4 5s-4-2-4-5z" /><path d="M30 54c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8z" fill="currentColor" fill-opacity=".3" />' +
+    '<rect x="16" y="86" width="10" height="24" rx="2" /><rect x="32" y="86" width="10" height="24" rx="2" /><rect x="18" y="98" width="6" height="10" fill="currentColor" fill-opacity=".35" stroke="none" /><rect x="34" y="98" width="6" height="10" fill="currentColor" fill-opacity=".75" stroke="none" /></g>',
+  /* หลักการนับเบื้องต้น: แผนภาพต้นไม้แตกกิ่ง และใบกิจกรรม 2 ใบ */
+  counting: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<circle cx="18" cy="56" r="6" fill="currentColor" fill-opacity=".3" /><path d="M24 52l22-24M24 60l22 24" />' +
+    '<circle cx="52" cy="26" r="5" /><circle cx="52" cy="86" r="5" /><path d="M57 24l18-12M57 28l18 10M57 84l18-10M57 88l18 12" opacity=".85" />' +
+    '<circle cx="80" cy="10" r="3.5" fill="currentColor" /><circle cx="80" cy="40" r="3.5" fill="currentColor" /><circle cx="80" cy="72" r="3.5" fill="currentColor" /><circle cx="80" cy="102" r="3.5" fill="currentColor" />' +
+    '<rect x="92" y="54" width="20" height="26" rx="2" opacity=".7" /><rect x="88" y="60" width="20" height="26" rx="2" /><path d="M93 68h10M93 74h7" opacity=".7" /></g>',
+  /* ทบทวนเนื้อหาก่อนสอบเก็บคะแนนครั้งที่ 2: สมุดสรุป เครื่องหมายบวกลบคูณหาร ปากกาเน้นข้อความ และเป้าคะแนน */
+  mathreview: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M60 22c-12-7-28-8-46-5v76c18-3 34-2 46 5 12-7 28-8 46-5V17c-18-3-34-2-46 5z" /><path d="M60 22v76" />' +
+    '<path d="M30 40h12M36 34v12M28 62h14M78 36l10 10M88 36L78 46M76 62h14M83 56v.1M83 68v.1" />' +
+    '<path d="M26 80h20" stroke-width="7" opacity=".35" /><path d="M74 80h20" opacity=".7" />' +
+    '<circle cx="98" cy="104" r="12" /><circle cx="98" cy="104" r="5" /><path d="M98 104l14-14M108 90h4v4" /></g>',
   /* สำรอง: สมุดงานทั่วไป */
   general: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
     '<rect x="26" y="16" width="68" height="88" rx="6" /><path d="M46 16v-4h28v4" /><path d="M40 44l6 6 10-12M40 66l6 6 10-12" />' +
