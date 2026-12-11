@@ -265,6 +265,48 @@ window.M54_HW_ART = {
     '<path d="M30 40h12M36 34v12M28 62h14M78 36l10 10M88 36L78 46M76 62h14M83 56v.1M83 68v.1" />' +
     '<path d="M26 80h20" stroke-width="7" opacity=".35" /><path d="M74 80h20" opacity=".7" />' +
     '<circle cx="98" cy="104" r="12" /><circle cx="98" cy="104" r="5" /><path d="M98 104l14-14M108 90h4v4" /></g>',
+  /* ภาษาไทย: สไลด์แปลความหมายเพลง (งานคู่) */
+  songslides: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<rect x="10" y="14" width="76" height="58" rx="6" /><path d="M48 72v14M34 100l14-14 14 14" />' +
+    '<path d="M24 54V32l18-5v22" /><path d="M24 38l18-5" opacity=".7" />' +
+    '<ellipse cx="20" cy="55" rx="5" ry="4" fill="currentColor" fill-opacity=".3" /><ellipse cx="38" cy="50" rx="5" ry="4" fill="currentColor" fill-opacity=".3" />' +
+    '<path d="M54 32h22M54 42h18M54 52h22M54 62h12" opacity=".8" />' +
+    '<path d="M104 26v24" /><ellipse cx="100" cy="51" rx="5" ry="4" fill="currentColor" /><path d="M104 26c6 2 9 7 8 13" />' +
+    '<circle cx="86" cy="96" r="6" /><path d="M76 112c1-6 5-9 10-9s9 3 10 9" /><circle cx="104" cy="96" r="6" /><path d="M94 112c1-6 5-9 10-9s9 3 10 9" /></g>',
+  /* การงานอาชีพ: ผลไม้แกะสลัก */
+  fruitcarve: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<circle cx="48" cy="70" r="34" />' +
+    '<path d="M48 60c-5-6-5-14 0-20c5 6 5 14 0 20z" transform="rotate(0 48 70)" /><path d="M48 60c-5-6-5-14 0-20c5 6 5 14 0 20z" transform="rotate(60 48 70)" /><path d="M48 60c-5-6-5-14 0-20c5 6 5 14 0 20z" transform="rotate(120 48 70)" /><path d="M48 60c-5-6-5-14 0-20c5 6 5 14 0 20z" transform="rotate(180 48 70)" /><path d="M48 60c-5-6-5-14 0-20c5 6 5 14 0 20z" transform="rotate(240 48 70)" /><path d="M48 60c-5-6-5-14 0-20c5 6 5 14 0 20z" transform="rotate(300 48 70)" />' +
+    '<circle cx="48" cy="70" r="6" fill="currentColor" fill-opacity=".3" />' +
+    '<path d="M48 36c0-6 2-10 6-12" /><path d="M54 26c6-6 14-6 18-2c-6 6-14 6-18 2z" fill="currentColor" fill-opacity=".3" />' +
+    '<path d="M92 46l18-30 2 4-14 28z" /><path d="M92 46l-9 13" stroke-width="7" />' +
+    '<path d="M104 68v12M98 74h12" opacity=".6" /><path d="M94 92v6M91 95h6" opacity=".5" /></g>',
+  /* ภาษาอังกฤษเพื่อการท่องเที่ยว: สร้างรูปภาพสถานที่ท่องเที่ยว */
+  travelart: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<rect x="12" y="12" width="76" height="62" rx="4" />' +
+    '<circle cx="70" cy="30" r="7" fill="currentColor" fill-opacity=".3" />' +
+    '<path d="M18 68l18-24 12 14 10-10 24 20" />' +
+    '<path d="M40 30q3-3 6 0q3-3 6 0" opacity=".8" />' +
+    '<path d="M28 74l-10 36M72 74l10 36M50 74v32" />' +
+    '<path d="M112 40L96 68" stroke-width="5" /><path d="M96 68l-6 10 9-5z" fill="currentColor" />' +
+    '<circle cx="100" cy="96" r="4" fill="currentColor" fill-opacity=".3" /><circle cx="110" cy="106" r="3" fill="currentColor" fill-opacity=".3" /></g>',
+  /* แนะแนว: ระบบสมัครอุดมศึกษา */
+  admission: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<rect x="10" y="52" width="74" height="56" rx="6" /><path d="M10 64h74" />' +
+    '<circle cx="18" cy="58" r="1.5" fill="currentColor" /><circle cx="25" cy="58" r="1.5" fill="currentColor" /><circle cx="32" cy="58" r="1.5" fill="currentColor" />' +
+    '<rect x="20" y="72" width="9" height="9" rx="2" /><path d="M22 76l2 2 4-5" /><path d="M36 76h38" opacity=".8" />' +
+    '<rect x="20" y="86" width="9" height="9" rx="2" /><path d="M22 90l2 2 4-5" /><path d="M36 90h30" opacity=".8" />' +
+    '<path d="M58 22l28-12 28 12-28 12z" fill="currentColor" fill-opacity=".3" />' +
+    '<path d="M70 28v12c8 5 24 5 32 0V28" /><path d="M114 22v16" /><circle cx="114" cy="41" r="3" fill="currentColor" /></g>',
+  /* วิทยาการคำนวณ: ใบงานการสำรวจข้อมูล */
+  datasurvey: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<rect x="12" y="18" width="54" height="88" rx="6" /><rect x="27" y="11" width="24" height="12" rx="4" fill="currentColor" fill-opacity=".3" />' +
+    '<circle cx="23" cy="42" r="4" fill="currentColor" fill-opacity=".5" /><path d="M32 42h24" opacity=".8" />' +
+    '<circle cx="23" cy="58" r="4" /><path d="M32 58h20" opacity=".8" />' +
+    '<circle cx="23" cy="74" r="4" fill="currentColor" fill-opacity=".5" /><path d="M32 74h24" opacity=".8" />' +
+    '<circle cx="23" cy="90" r="4" /><path d="M32 90h16" opacity=".8" />' +
+    '<circle cx="88" cy="62" r="18" /><path d="M101 75l12 12" stroke-width="6" />' +
+    '<path d="M80 70v-6M88 70v-14M96 70v-9" /></g>',
   /* สำรอง: สมุดงานทั่วไป */
   general: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
     '<rect x="26" y="16" width="68" height="88" rx="6" /><path d="M46 16v-4h28v4" /><path d="M40 44l6 6 10-12M40 66l6 6 10-12" />' +
@@ -285,5 +327,6 @@ window.M54_HW_TONES = {
   "ชีววิทยา": ["#1d5230", "#3fa35a"],
   "คณิตศาสตร์พื้นฐาน": ["#20404f", "#3f7f8f"],
   "ฟิสิกส์เพิ่มเติม": ["#0f2a4a", "#2a5f9e"],
-  "IS2": ["#3a2a0a", "#9a6a14"]
+  "IS2": ["#3a2a0a", "#9a6a14"],
+  "แนะแนว": ["#4b1650", "#9b3fa3"]
 };
