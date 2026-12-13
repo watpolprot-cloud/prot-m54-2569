@@ -208,8 +208,13 @@ try {
     if (f.name === ".git" || f.name === "node_modules") continue;
     const p = path.join(dir, f.name);
     if (f.isDirectory()) scanKeys(p);
-    else if (/\.(js|gs|html|md|json|txt|csv|css)$/i.test(f.name) && /AIza[0-9A-Za-z_-]{35}/.test(fs.readFileSync(p, "utf8")))
-      err(`พบสิ่งที่คล้ายรหัส API ของ Google ใน ${path.relative(ROOT, p)} ห้ามเผยแพร่ ลบออกก่อน แล้วเปลี่ยนรหัสใหม่ที่ Google AI Studio`);
+    else if (/\.(js|gs|html|md|json|txt|csv|css)$/i.test(f.name)) {
+      const t = fs.readFileSync(p, "utf8");
+      if (/AIza[0-9A-Za-z_-]{35}/.test(t))
+        err(`พบสิ่งที่คล้ายรหัส API ของ Google ใน ${path.relative(ROOT, p)} ห้ามเผยแพร่ ลบออกก่อน แล้วเปลี่ยนรหัสใหม่ที่ Google AI Studio`);
+      if (/sk-ant-[0-9A-Za-z_-]{20,}/.test(t))
+        err(`พบสิ่งที่คล้ายรหัส API ของ Claude ใน ${path.relative(ROOT, p)} ห้ามเผยแพร่ ลบออกก่อน แล้วลบรหัสนั้นที่ platform.claude.com/keys/api-keys และสร้างรหัสใหม่`);
+    }
   }
 })(ROOT);
 
