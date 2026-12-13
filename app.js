@@ -729,7 +729,7 @@
   window.addEventListener("scroll", function () { $("#topbar").classList.toggle("solid", window.scrollY > 40); }, { passive: true });
 
   /* ---------- ผู้ช่วยตอบคำถาม (แชตบอต) ----------
-     เว็บส่งคำถามไปที่ Web app ของ Google Apps Script (SITE.chatbot.url) ซึ่งเก็บรหัส Gemini ไว้ฝั่งเซิร์ฟเวอร์
+     เว็บส่งคำถามไปที่ Web app ของ Google Apps Script (SITE.chatbot.url) ซึ่งเก็บรหัส Claude ไว้ฝั่งเซิร์ฟเวอร์
      ในเว็บนี้จึงไม่มีรหัสใด ๆ ถ้า url ว่าง ปุ่มผู้ช่วยจะไม่แสดง */
   var botN = 0;
   /* สัญลักษณ์ผู้ช่วย: เฟือง (วิศวกรรม) วงเวียนเขียนแบบรูปตัว A (สถาปัตยกรรม) บนกระดาษกริดพิมพ์เขียว */
@@ -772,7 +772,7 @@
       '<button type="button" class="cb-tool" data-cb="reset">เริ่มใหม่</button><button type="button" class="cb-tool" data-cb="close">ปิด</button></header>' +
       '<div class="cb-log" id="cbLog" aria-live="polite"></div>' +
       '<form class="cb-form" id="cbForm"><textarea id="cbIn" rows="1" maxlength="500" placeholder="พิมพ์คำถามที่นี่" aria-label="พิมพ์คำถาม"></textarea><button type="submit" class="cb-send">ส่ง</button></form>' +
-      '<p class="cb-note">' + tx("ตอบโดย AI (Google Gemini) จากข้อมูลบนเว็บ อาจคลาดเคลื่อนได้ เรื่องสำคัญโปรดยืนยันกับครูที่ปรึกษา และอย่าพิมพ์ข้อมูลส่วนตัวในช่องคำถาม") + "</p>";
+      '<p class="cb-note">' + tx("ตอบโดย AI (Claude ของ Anthropic) จากข้อมูลบนเว็บ อาจคลาดเคลื่อนได้ เรื่องสำคัญโปรดยืนยันกับครูที่ปรึกษา และอย่าพิมพ์ข้อมูลส่วนตัวในช่องคำถาม") + "</p>";
     document.body.appendChild(fab); document.body.appendChild(box); document.body.classList.add("has-cb");
     var logEl = $("#cbLog", box), input = $("#cbIn", box), sendBtn = $(".cb-send", box);
 
