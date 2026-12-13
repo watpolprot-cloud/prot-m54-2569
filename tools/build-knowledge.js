@@ -86,8 +86,14 @@ function build() {
     const per = Object.fromEntries((T.periods || []).map((p) => [p.n, p.time]));
     const A = T.alt;
     if (A) L.push(`${A.label} ใช้ ${A.from} ถึง ${A.to}: ${clean(A.why)} เวลาคาบ: ` + A.periods.map((t, i) => `คาบ ${i + 1} ${t}`).join(" · ") + " · เรียนเสร็จ " + Object.entries(A.ends || {}).map(([d, t]) => `วัน${d} ${t} น.`).join(" · ") + (A.tentative ? " (โรงเรียนยังอาจปรับเปลี่ยน)" : "") + " · นอกช่วงนี้ใช้เวลาคาบปกติข้างล่าง");
+    /* คาบคู่ (span) ต้องบอกเวลาตั้งแต่ต้นคาบแรกถึงท้ายคาบสุดท้าย เช่น คาบ 1-2 = 08.30–10.10 */
+    const perTime = (c) => {
+      const a = per[c.p], b = per[c.p + (c.span || 1) - 1];
+      if (!a) return "";
+      return " (" + (b && b !== a ? a.split("–")[0] + "–" + b.split("–").pop() : a) + ")";
+    };
     Object.entries(T.days || {}).forEach(([d, list]) => {
-      L.push(`วัน${d}: ` + list.map((c) => `คาบ ${c.p}${c.span > 1 ? "-" + (c.p + c.span - 1) : ""}${per[c.p] ? " (" + per[c.p] + ")" : ""} ${c.code || ""} ${c.name || ""}${c.teacher ? " " + c.teacher : ""}${c.room ? " ห้อง " + c.room : ""}`.replace(/\s+/g, " ")).join(" · "));
+      L.push(`วัน${d}: ` + list.map((c) => `คาบ ${c.p}${c.span > 1 ? "-" + (c.p + c.span - 1) : ""}${perTime(c)} ${c.code || ""} ${c.name || ""}${c.teacher ? " " + c.teacher : ""}${c.room ? " ห้อง " + c.room : ""}`.replace(/\s+/g, " ")).join(" · "));
     });
   }
   const DU = S.duty;
