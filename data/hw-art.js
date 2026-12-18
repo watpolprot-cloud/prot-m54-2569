@@ -307,6 +307,57 @@ window.M54_HW_ART = {
     '<circle cx="23" cy="90" r="4" /><path d="M32 90h16" opacity=".8" />' +
     '<circle cx="88" cy="62" r="18" /><path d="M101 75l12 12" stroke-width="6" />' +
     '<path d="M80 70v-6M88 70v-14M96 70v-9" /></g>',
+  /* IS2: แก้เค้าโครงงานให้เป็นฉบับสมบูรณ์ */
+  outline: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M20 12h50l16 16v80a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4z" /><path d="M70 12v16h16" />' +
+    '<rect x="26" y="24" width="24" height="7" rx="2" fill="currentColor" fill-opacity=".3" />' +
+    '<path d="M26 44h44M26 54h22M26 64h44M26 74h32" opacity=".8" /><path d="M50 58l5-8 5 8" />' +
+    '<path d="M52 54h18" stroke-dasharray="3 4" opacity=".8" />' +
+    '<circle cx="88" cy="92" r="16" fill="currentColor" fill-opacity=".3" /><path d="M80 92l6 6 10-12" />' +
+    '<path d="M106 18l7 7-21 25-9 3 2-9z" /><path d="M101 23l7 7" opacity=".7" /></g>',
+  /* ภาษาอังกฤษ: จด Reflexive Pronouns */
+  mirror: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<ellipse cx="46" cy="46" rx="28" ry="32" /><path d="M46 78v28" stroke-width="7" />' +
+    '<circle cx="38" cy="42" r="2.5" fill="currentColor" /><circle cx="54" cy="42" r="2.5" fill="currentColor" /><path d="M38 54q8 7 16 0" />' +
+    '<path d="M28 32q4-10 14-14" opacity=".6" />' +
+    '<path d="M84 50h20a9 9 0 0 0 0-18H90" /><path d="M96 26l-7 6 7 6" />' +
+    '<path d="M84 74h26M84 86h20M84 98h24" opacity=".8" /></g>',
+  /* สอบย่อย */
+  quiz: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<rect x="16" y="24" width="62" height="80" rx="6" /><rect x="33" y="16" width="28" height="14" rx="7" fill="currentColor" fill-opacity=".3" />' +
+    '<circle cx="30" cy="48" r="5" /><path d="M42 48h26" opacity=".8" />' +
+    '<circle cx="30" cy="66" r="5" fill="currentColor" fill-opacity=".6" /><path d="M42 66h22" opacity=".8" />' +
+    '<circle cx="30" cy="84" r="5" /><path d="M42 84h26" opacity=".8" />' +
+    '<path d="M102 14l-15 30h12l-8 26 21-34H100l8-22z" fill="currentColor" fill-opacity=".3" />' +
+    '<path d="M88 106l18-18 6 6-18 18-8 2z" /></g>',
+  /* สอบกลางภาค */
+  midterm: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M36 22v-6h56v74h-6" opacity=".45" /><path d="M29 29v-6h56v74h-6" opacity=".7" />' +
+    '<rect x="22" y="30" width="56" height="74" rx="4" />' +
+    '<rect x="30" y="40" width="40" height="9" rx="2" fill="currentColor" fill-opacity=".3" />' +
+    '<path d="M30 60h40M30 70h32M30 80h40M30 90h24" opacity=".8" />' +
+    '<path d="M94 62h20M94 108h20" /><path d="M97 62c0 14 14 14 14 23s-14 9-14 23M111 62c0 14-14 14-14 23s14 9 14 23" />' +
+    '<path d="M100 104h8l-4-7z" fill="currentColor" /></g>',
+  /* ชีววิทยา: สอบ */
+  microscope: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<rect x="16" y="98" width="58" height="9" rx="3" />' +
+    '<path d="M60 98c12-10 14-32 2-46" /><path d="M26 76h40" /><path d="M34 72h20" stroke-width="5" opacity=".7" />' +
+    '<path d="M30 24l12-7 20 34-12 7z" fill="currentColor" fill-opacity=".3" /><path d="M26 16l11-6 4 7-11 6z" />' +
+    '<path d="M52 58l4 10" /><circle cx="66" cy="70" r="5" />' +
+    '<rect x="84" y="28" width="28" height="40" rx="4" /><path d="M90 40h16M90 50h12" opacity=".8" /><path d="M90 60l3 3 6-7" /></g>',
+  /* ชีววิทยา: วาดหัวใจบนเสื้อยืดสีขาว */
+  heartshirt: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M44 16L20 28l8 18 8-4v62h48V42l8 4 8-18-24-12c-4 8-9 12-16 12s-12-4-16-12z" />' +
+    '<path d="M60 84c-14-9-20-16-20-23a9 9 0 0 1 20-4a9 9 0 0 1 20 4c0 7-6 14-20 23z" fill="currentColor" fill-opacity=".3" />' +
+    '<path d="M48 96h24" opacity=".7" />' +
+    '<path d="M114 58l-12 20" stroke-width="4" /><path d="M102 78l-5 9 8-4z" fill="currentColor" /></g>',
+  /* ภาษาอังกฤษเพื่อการท่องเที่ยว: Directions & Prepositions of Place */
+  directions: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M42 18v90M30 108h24" />' +
+    '<path d="M42 26h38l8 9-8 9H42z" fill="currentColor" fill-opacity=".3" />' +
+    '<path d="M42 54H14l-7 8 7 8h28z" />' +
+    '<circle cx="88" cy="88" r="18" /><path d="M88 74l5 14-5 14-5-14z" fill="currentColor" fill-opacity=".3" /><path d="M88 66v-4" />' +
+    '<path d="M62 108c4-6 8-8 12-8" stroke-dasharray="3 5" opacity=".7" /></g>',
   /* สำรอง: สมุดงานทั่วไป */
   general: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
     '<rect x="26" y="16" width="68" height="88" rx="6" /><path d="M46 16v-4h28v4" /><path d="M40 44l6 6 10-12M40 66l6 6 10-12" />' +
