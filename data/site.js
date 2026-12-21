@@ -4,7 +4,7 @@
    - วันที่ใช้ ค.ศ. รูปแบบ YYYY-MM-DD เสมอ เว็บจะแปลงเป็น พ.ศ. ให้เอง
    ========================================================= */
 window.M54_SITE = {
-  updated: "2026-12-18",          // วันที่อัปเดตเว็บล่าสุด (แก้ทุกครั้งที่อัปเดต)
+  updated: "2026-12-21",          // วันที่อัปเดตเว็บล่าสุด (แก้ทุกครั้งที่อัปเดต)
   term: "2/2569",                  // ภาคเรียนปัจจุบัน
   termStart: "2026-10-26",         // วันเปิดภาคเรียนปัจจุบัน (ยืนยันแล้ว: ประกาศโรงเรียน)
 
@@ -228,7 +228,7 @@ window.M54_SITE = {
     { date: "2027-01-04", end: "", title: "เปิดเรียนตามปกติหลังหยุดปีใหม่", cat: "schedule", time: "", place: "", news: "2569-12-09-new-year-closure" },
     { date: "2027-01-04", end: "", title: "ส่งรายชื่อนักเรียนขาดเรียนเกิน 10% และส่งผลการเรียน 50%", cat: "exam", time: "", place: "", news: "2569-11-08-academic-calendar" },
     { date: "2027-01-06", end: "", title: "กิจกรรม PROT CAREER (กลุ่มสาระฯ การงานอาชีพ)", cat: "event", time: "", place: "", news: "2569-11-08-academic-calendar" },
-    { date: "2027-01-07", end: "", title: "ประกาศผลการเรียน 50%", cat: "exam", time: "", place: "", news: "2569-11-08-academic-calendar" },
+    { date: "2027-01-07", end: "", title: "ประกาศผลการเรียน 50% (ดูคะแนนในแอป PROT Student Care)", cat: "exam", time: "", place: "", news: "2569-12-21-teacher-meeting" },
     { date: "2027-01-08", end: "", title: "กิจกรรมวันเด็กแห่งชาติ (วันเด็กแห่งชาติตรงกับ ส. 9 ม.ค.)", cat: "event", time: "", place: "", news: "2569-11-08-academic-calendar" },
     { date: "2027-01-15", end: "", title: "ปิดช่วงเรียนซ้ำ ครั้งที่ 2 (ครูประจำวิชาส่งผล)", cat: "exam", time: "", place: "", news: "2569-11-08-academic-calendar" },
     { date: "2027-01-16", end: "", title: "วันครู", cat: "schedule", time: "", place: "", news: "2569-11-08-academic-calendar" },
