@@ -1,0 +1,9 @@
+{
+  "name": "m54-booth3d",
+  "private": true,
+  "type": "module",
+  "description": "แบบจำลอง 3 มิติ ฉากถ่ายรูป ม.5/4 (แก้ขนาดที่ src/dims.js แก้ข้อความที่ src/content.js แล้วรัน npm install และ npm run build)",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
