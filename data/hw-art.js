@@ -358,6 +358,28 @@ window.M54_HW_ART = {
     '<path d="M42 54H14l-7 8 7 8h28z" />' +
     '<circle cx="88" cy="88" r="18" /><path d="M88 74l5 14-5 14-5-14z" fill="currentColor" fill-opacity=".3" /><path d="M88 66v-4" />' +
     '<path d="M62 108c4-6 8-8 12-8" stroke-dasharray="3 5" opacity=".7" /></g>',
+  /* ศิลปะ: กระดาษร้อยปอนด์ ปากกาตัดเส้น เทปนิตโต้ */
+  artsupplies: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<rect x="10" y="18" width="58" height="80" rx="3" />' +
+    '<path d="M20 82c8-16 18-22 28-14s14-12 10-26" opacity=".8" /><path d="M48 68c4-6 10-8 14-6" opacity=".6" />' +
+    '<path d="M98 24l8 4-22 52-8-4z" /><path d="M93 36l8 4" opacity=".7" /><path d="M76 76l8 4-6 10z" fill="currentColor" />' +
+    '<circle cx="100" cy="96" r="13" /><circle cx="100" cy="96" r="6" fill="currentColor" fill-opacity=".3" /><path d="M100 109h14" /></g>',
+  /* ชีววิทยา: จดเพิ่มเติมในชีท */
+  bionotes: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M18 12h48l14 14v82H18z" /><path d="M66 12v14h14" />' +
+    '<ellipse cx="44" cy="48" rx="18" ry="14" /><circle cx="48" cy="46" r="5" fill="currentColor" fill-opacity=".3" />' +
+    '<circle cx="36" cy="52" r="1.8" fill="currentColor" /><circle cx="55" cy="54" r="1.8" fill="currentColor" />' +
+    '<path d="M28 76h40M28 86h34M28 96h40" opacity=".8" />' +
+    '<path d="M106 30l7 7-24 28-9 3 2-9z" /><path d="M100 36l7 7" opacity=".7" />' +
+    '<path d="M100 86v16M92 94h16" /></g>',
+  /* ภาษาอังกฤษเพื่อการท่องเที่ยว: role-play Shopping (กลุ่ม 5 คน) */
+  shopping: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M44 54h32l-4 38H48z" fill="currentColor" fill-opacity=".2" /><path d="M52 54v-6a8 8 0 0 1 16 0v6" />' +
+    '<circle cx="18" cy="62" r="8" /><path d="M6 94c1-12 6-18 12-18s11 6 12 18" />' +
+    '<circle cx="102" cy="62" r="8" /><path d="M90 94c1-12 6-18 12-18s11 6 12 18" />' +
+    '<rect x="6" y="12" width="40" height="22" rx="6" /><path d="M16 34l-2 8 9-8" /><path d="M13 21h26M13 27h16" opacity=".8" />' +
+    '<rect x="74" y="18" width="40" height="22" rx="6" /><path d="M104 40l2 8-9-8" /><path d="M81 27h26M81 33h14" opacity=".8" />' +
+    '<circle cx="40" cy="106" r="4" opacity=".6" /><circle cx="60" cy="106" r="4" opacity=".6" /><circle cx="80" cy="106" r="4" opacity=".6" /></g>',
   /* สำรอง: สมุดงานทั่วไป */
   general: '<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
     '<rect x="26" y="16" width="68" height="88" rx="6" /><path d="M46 16v-4h28v4" /><path d="M40 44l6 6 10-12M40 66l6 6 10-12" />' +
