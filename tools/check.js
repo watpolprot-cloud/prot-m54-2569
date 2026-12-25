@@ -235,12 +235,15 @@ const SKIP_DIRS = new Set([".git", "archive", "img", "node_modules", "tools"]);
 /* app.js เป็นโค้ด ส่วนคู่มือพูดถึงกฎเรื่องข้อมูลส่วนบุคคลจึงมีคำต้องห้ามอยู่แล้ว
    knowledge.txt สร้างจากไฟล์ข้อมูลที่สแกนแล้ว จึงไม่สแกนซ้ำ */
 const SKIP_FILES = new Set(["app.js", "README.md", "UPDATE_GUIDE.md", "knowledge.txt"]);
+/* แบบจำลอง 3 มิติ: ข้ามเฉพาะไฟล์โค้ดและพิกัดที่มีทศนิยมจำนวนมาก
+   ข้อความที่คนอ่านอยู่ใน booth3d/src/content.js และ cuts.js ยังสแกนตามปกติ */
+const SKIP_PATHS = new Set(["index.html", "src/main.js", "src/model.js", "src/dims.js", "src/assets/shapes.json"].map((f) => path.join(ROOT, "booth3d", f)));
 function walk(dir, out) {
   for (const f of fs.readdirSync(dir, { withFileTypes: true })) {
     if (f.name.startsWith(".") && f.name !== ".nojekyll") continue;
     const p = path.join(dir, f.name);
     if (f.isDirectory()) { if (!SKIP_DIRS.has(f.name)) walk(p, out); }
-    else if (/\.(js|html|md|json|txt|csv)$/i.test(f.name) && !SKIP_FILES.has(f.name)) out.push(p);
+    else if (/\.(js|html|md|json|txt|csv)$/i.test(f.name) && !SKIP_FILES.has(f.name) && !SKIP_PATHS.has(p)) out.push(p);
   }
   return out;
 }
